@@ -1,0 +1,17 @@
+﻿# Banco de dados
+*.db
+*.sqlite
+*.db-journal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
